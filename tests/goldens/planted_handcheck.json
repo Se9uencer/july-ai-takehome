@@ -1,0 +1,69 @@
+{
+  "screens": ["s01", "s07", "s11"],
+  "runs": ["a/run_1", "b/run_1"],
+  "summary": {
+    "matches_correct": "13/14",
+    "real_hits_caught": "13/14",
+    "known_mismatches": ["b1-s11-8"]
+  },
+  "findings": [
+    {"finding_id": "a1-s01-1", "screen": "s01", "side": "a", "expected": null},
+    {"finding_id": "a1-s01-2", "screen": "s01", "side": "a", "expected": "s01-p2"},
+    {"finding_id": "a1-s01-3", "screen": "s01", "side": "a", "expected": null},
+    {"finding_id": "a1-s01-4", "screen": "s01", "side": "a", "expected": "s01-p3"},
+    {"finding_id": "a1-s01-5", "screen": "s01", "side": "a", "expected": null},
+    {"finding_id": "a1-s01-6", "screen": "s01", "side": "a", "expected": null},
+
+    {"finding_id": "a1-s07-1", "screen": "s07", "side": "a", "expected": "s07-p1"},
+    {"finding_id": "a1-s07-2", "screen": "s07", "side": "a", "expected": null},
+    {"finding_id": "a1-s07-3", "screen": "s07", "side": "a", "expected": null},
+    {"finding_id": "a1-s07-4", "screen": "s07", "side": "a", "expected": null},
+    {"finding_id": "a1-s07-5", "screen": "s07", "side": "a", "expected": "s07-p2"},
+    {"finding_id": "a1-s07-6", "screen": "s07", "side": "a", "expected": null},
+
+    {"finding_id": "a1-s11-1", "screen": "s11", "side": "a", "expected": "s11-p3"},
+    {"finding_id": "a1-s11-2", "screen": "s11", "side": "a", "expected": null},
+    {"finding_id": "a1-s11-3", "screen": "s11", "side": "a", "expected": "s11-p1"},
+    {"finding_id": "a1-s11-4", "screen": "s11", "side": "a", "expected": null},
+    {"finding_id": "a1-s11-5", "screen": "s11", "side": "a", "expected": null},
+    {"finding_id": "a1-s11-6", "screen": "s11", "side": "a", "expected": null},
+
+    {"finding_id": "b1-s01-1", "screen": "s01", "side": "b", "expected": null},
+    {"finding_id": "b1-s01-2", "screen": "s01", "side": "b", "expected": null},
+    {"finding_id": "b1-s01-3", "screen": "s01", "side": "b", "expected": "s01-p2"},
+    {"finding_id": "b1-s01-4", "screen": "s01", "side": "b", "expected": "s01-p3"},
+    {"finding_id": "b1-s01-5", "screen": "s01", "side": "b", "expected": null},
+    {"finding_id": "b1-s01-6", "screen": "s01", "side": "b", "expected": null},
+    {"finding_id": "b1-s01-7", "screen": "s01", "side": "b", "expected": null},
+    {"finding_id": "b1-s01-8", "screen": "s01", "side": "b", "expected": null},
+    {"finding_id": "b1-s01-9", "screen": "s01", "side": "b", "expected": "s01-p1"},
+    {"finding_id": "b1-s01-10", "screen": "s01", "side": "b", "expected": null},
+
+    {"finding_id": "b1-s07-1", "screen": "s07", "side": "b", "expected": "s07-p1"},
+    {"finding_id": "b1-s07-2", "screen": "s07", "side": "b", "expected": null},
+    {"finding_id": "b1-s07-3", "screen": "s07", "side": "b", "expected": "s07-p2"},
+    {"finding_id": "b1-s07-4", "screen": "s07", "side": "b", "expected": null},
+    {"finding_id": "b1-s07-5", "screen": "s07", "side": "b", "expected": null},
+    {"finding_id": "b1-s07-6", "screen": "s07", "side": "b", "expected": null},
+    {"finding_id": "b1-s07-7", "screen": "s07", "side": "b", "expected": null},
+    {"finding_id": "b1-s07-8", "screen": "s07", "side": "b", "expected": null},
+    {"finding_id": "b1-s07-9", "screen": "s07", "side": "b", "expected": null},
+
+    {"finding_id": "b1-s11-1", "screen": "s11", "side": "b", "expected": null},
+    {"finding_id": "b1-s11-2", "screen": "s11", "side": "b", "expected": "s11-p3"},
+    {"finding_id": "b1-s11-3", "screen": "s11", "side": "b", "expected": "s11-p1"},
+    {"finding_id": "b1-s11-4", "screen": "s11", "side": "b", "expected": null},
+    {"finding_id": "b1-s11-5", "screen": "s11", "side": "b", "expected": null},
+    {"finding_id": "b1-s11-6", "screen": "s11", "side": "b", "expected": null},
+    {"finding_id": "b1-s11-7", "screen": "s11", "side": "b", "expected": null},
+    {
+      "finding_id": "b1-s11-8",
+      "screen": "s11",
+      "side": "b",
+      "expected": "s11-p2",
+      "frozen_matcher": "s11-p1",
+      "note": "Both-card bbox; longer Payment method label beats Pro plan square-corners issue. Known miss, not fixed."
+    },
+    {"finding_id": "b1-s11-9", "screen": "s11", "side": "b", "expected": null}
+  ]
+}

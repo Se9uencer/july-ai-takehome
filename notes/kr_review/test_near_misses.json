@@ -1,0 +1,584 @@
+[
+  {
+    "finding_id": "a5-s02-6",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s02",
+    "topic_hits": [
+      "empty area"
+    ],
+    "element": "Empty area below the invoice table",
+    "problem": "The table ends at about 70% of the page height with no pagination or row count, even though the header says there are 132 invoices and only 8 are shown.",
+    "fix": "Add pagination or a \"Showing 1\u20138 of 132\" footer beneath the table.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s03-4",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s03",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "The placeholder-style text in the notes textarea (\"Thanks for your business!...\")",
+    "problem": "The gray text looks like placeholder text, so it is unclear whether the note is saved content or an empty prompt.",
+    "fix": "Render real content in the dark body text color and keep gray only for true placeholders.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s03-5",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s03",
+    "topic_hits": [
+      "empty area"
+    ],
+    "element": "The totals block (Subtotal, Tax, Total due) in the Line items card",
+    "problem": "The totals are indented 4px more than the table columns, and a large empty area below them leaves the card unbalanced.",
+    "fix": "Align the totals' left edge and amounts with the table's 14px padding and trim the card's bottom space.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s05-3",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Placeholder text in inputs (\"Alex Morgan\", \"you@example.com\", \"At least 8 characters\")",
+    "problem": "The placeholder text is light gray on white with a very faint input border, giving low contrast.",
+    "fix": "Darken the placeholder to at least 4.5:1 contrast and strengthen the input border color.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s05-4",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "Left panel testimonial \"The best trip I've taken in years.\"",
+    "problem": "Small, light, semi-transparent text sits on the brighter green gradient at the bottom, with reduced contrast.",
+    "fix": "Increase the size and opacity to full white, or darken the gradient behind it.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s05-5",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Password hint \"Use 8 or more characters with a number.\" and terms text",
+    "problem": "The hint and legal text are very small (~12px) and gray, and the hint repeats the placeholder.",
+    "fix": "Raise them to 13\u201314px with darker gray, and show the hint once.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s05-6",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "empty area",
+      "gradient"
+    ],
+    "element": "Form column vertical placement and left panel layout",
+    "problem": "The form is vertically offset with a large empty area above it, and the left headline block is centered while the logo and quote sit at the edges, leaving a big empty gradient to the right.",
+    "fix": "Center the form vertically and tighten or balance the left content composition.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s07-2",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s07",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "Hero gradient card with \"Lisbon \u00b7 4 days\"",
+    "problem": "The large card is an empty gradient with no imagery, so it communicates nothing about the product or about Lisbon.",
+    "fix": "Put a real Lisbon photo or illustration in the card, with a scrim behind the caption.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s07-5",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s07",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "\"Lisbon \u00b7 4 days\" caption on the card",
+    "problem": "White text sits on the light mint corner of the gradient, which weakens contrast.",
+    "fix": "Add a dark gradient overlay behind the caption or move the caption to a darker area.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s08-5",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s08",
+    "topic_hits": [
+      "avatar"
+    ],
+    "element": "\"Add photo\" button and \"AM\" avatar",
+    "problem": "The \"Add photo\" button has a bold label and different styling from the other outlined controls and the secondary button, and its small size sits oddly beside the large avatar.",
+    "fix": "Align its label weight and border with the other secondary buttons and vertically center it with the avatar using consistent sizing.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s10-6",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s10",
+    "topic_hits": [
+      "uppercase"
+    ],
+    "element": "Section headings \"Comments and mentions\", \"Sharing\", \"Product updates\"",
+    "problem": "Section headings are only slightly larger than the row labels, and the gap between the last row of one group and the next heading is similar to the gap inside groups.",
+    "fix": "Increase the space above each group heading and make the headings more distinct, with a larger size or a muted uppercase style.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s11-4",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s11",
+    "topic_hits": [
+      "empty space"
+    ],
+    "element": "Plan and payment cards' padding and borders",
+    "problem": "The Payment card has empty space beneath the button while the plan card is tight, and the left card's border/radius looks different from the right card's.",
+    "fix": "Standardize card padding and corner radius and align content bottoms.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s12-6",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s12",
+    "topic_hits": [
+      "toolbar"
+    ],
+    "element": "Metadata lines \"Newsletter \u00b7 Draft\" and \"412 words \u00b7 2 min read\"",
+    "problem": "The draft status is tiny and grey, so it is easy to miss, and the word count floats far below the text with no anchoring.",
+    "fix": "Make the Draft status a distinct badge and dock the word count in a footer or the toolbar.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s13-6",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s13",
+    "topic_hits": [
+      "empty space",
+      "blank area"
+    ],
+    "element": "Footer note \"All plans include global edge network...\" and empty space below",
+    "problem": "The light grey small note floats with a large blank area beneath it, leaving the page bottom-light and the note easy to miss.",
+    "fix": "Darken the note slightly and rebalance the vertical spacing, e.g., add FAQ content or a tighter layout.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s15-6",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s15",
+    "topic_hits": [
+      "kebab",
+      "three-dot"
+    ],
+    "element": "Three-dot row menu buttons",
+    "problem": "The kebab icons are tiny with no visible button boundary or hover area.",
+    "fix": "Wrap them in a 32px minimum hit area with a hover background and an aria-label.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s16-3",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s16",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Email and Password input fields",
+    "problem": "The input borders are very light gray on white, and the placeholder and dot text are pale, so the fields are barely distinguishable from the card.",
+    "fix": "Darken the borders to about 3:1 contrast and use a darker placeholder color.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "a5-s17-3",
+    "prompt": "a",
+    "run": 5,
+    "screen": "s17",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "Promo banner text \"Code BASIL20 \u00b7 ends Sunday\"",
+    "problem": "Thin white small text on a bright orange gradient has low contrast, especially toward the lighter right side, and the banner has a large empty top half with no call to action.",
+    "fix": "Darken the gradient or add a scrim behind the text, increase the weight of the code line, and add a clear CTA button.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s02-5",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s02",
+    "topic_hits": [
+      "overflow"
+    ],
+    "element": "Table rows",
+    "problem": "Rows give no visible affordance for being clickable and have no row actions or menu, so users can't tell how to open, send or edit an invoice.",
+    "fix": "Add a hover state and a trailing overflow (\u22ef) actions menu with a label or tooltip.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s02-9",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s02",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Search invoices or clients input",
+    "problem": "Placeholder text and magnifier icon are pale grey on white and the border is faint.",
+    "fix": "Darken the placeholder and border.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s02-10",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s02",
+    "topic_hits": [
+      "empty area"
+    ],
+    "element": "Empty area below table",
+    "problem": "The table has no pagination or count, even though the header says 132 invoices and only 8 are shown.",
+    "fix": "Add pagination or a \"Showing 1\u20138 of 132\" footer.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s03-4",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s03",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "The \"Notes to client\" text area",
+    "problem": "The note text is gray like placeholder text, and the box has no visible label tie or edit affordance, so it is unclear whether it is editable or filled in.",
+    "fix": "Use full-strength text color for entered content and a clear input border/focus style.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s03-6",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s03",
+    "topic_hits": [
+      "empty space"
+    ],
+    "element": "Totals block (\"Subtotal\", \"Tax (0%)\", \"Total due\")",
+    "problem": "The totals are inset differently from the table above (left at 287 vs 283), and there is a large empty space below them in the card.",
+    "fix": "Align the totals' left edge and right edge with the table columns and trim the empty bottom padding.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s04-7",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s04",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Email address input placeholder",
+    "problem": "The placeholder text 'name@company.com' is very light grey on white and the input border is faint.",
+    "fix": "Darken the placeholder and the border to meet at least 4.5:1 and 3:1 contrast.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s04-10",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s04",
+    "topic_hits": [
+      "avatar",
+      "placeholder",
+      "kebab"
+    ],
+    "element": "Pending invitation rows",
+    "problem": "Pending rows have no avatar, so their text starts at the card edge and does not align with the member names above, and the action buttons are not aligned with the kebab column.",
+    "fix": "Use a matching avatar or placeholder icon and align the actions to the same right edge as the member rows.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s05-3",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Password input",
+    "problem": "The password field has no show/hide toggle, and the requirement hint sits below it in small grey text, duplicating the placeholder.",
+    "fix": "Add an eye icon toggle with an accessible label and merge the hint and placeholder into one clear rule.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s05-4",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Input placeholders (Alex Morgan, you@example.com, At least 8 characters)",
+    "problem": "The placeholder text is light grey on white with low contrast, and the field borders are faint.",
+    "fix": "Darken placeholder text to at least 4.5:1 contrast and strengthen the input borders.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s05-5",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "Quote \"The best trip I've taken in years.\" \u2014 Hannah, Lisbon",
+    "problem": "The small, semi-transparent light text sits on the brighter green at the bottom of the gradient, so contrast is weak.",
+    "fix": "Increase the text size and opacity or darken the gradient behind the quote.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s05-7",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s05",
+    "topic_hits": [
+      "empty area"
+    ],
+    "element": "Form column vertical placement",
+    "problem": "The form block sits low with a large empty area above it and does not align with the left panel's headline or logo.",
+    "fix": "Center the form vertically, or align its top edge to a shared grid with the left content.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s07-2",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s07",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "Hero card with \"Lisbon \u00b7 4 days\"",
+    "problem": "The hero card is an empty gradient with no image or illustration, so it doesn't show what the product delivers, and the \"Lisbon \u00b7 4 days\" caption has no context.",
+    "fix": "Add a real destination photo or itinerary preview in the card, and darken the lower area so the caption stays legible.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s08-4",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s08",
+    "topic_hits": [
+      "avatar",
+      "placeholder"
+    ],
+    "element": "Add photo button and AM avatar",
+    "problem": "The avatar placeholder looks static and unrelated to the button, and it's not obvious that the photo is optional or that the avatar is tappable.",
+    "fix": "Make the avatar tappable with a camera badge, and mark the photo as optional.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s08-8",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s08",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Home city placeholder text \"e.g. Manchester\"",
+    "problem": "Light gray placeholder on white has marginal contrast, and the empty field is not marked as required or optional.",
+    "fix": "Darken the placeholder slightly and add 'Optional' to the labels where it applies.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s11-9",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s11",
+    "topic_hits": [
+      "blank area"
+    ],
+    "element": "Content area layout",
+    "problem": "The content is capped at about 908px and left-aligned, leaving a large blank area on the right and below.",
+    "fix": "Center the content column or let it use more of the width.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s12-3",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s12",
+    "topic_hits": [
+      "avatar"
+    ],
+    "element": "Avatar chips \"MR\" and \"JR\"",
+    "problem": "The two initials circles are unexplained: they could be collaborators, viewers or owners, and it is unclear whether they are clickable.",
+    "fix": "Add tooltips with full names and roles, and make them open the sharing or collaborators panel.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s12-5",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s12",
+    "topic_hits": [
+      "share button",
+      "toolbar",
+      "overflow"
+    ],
+    "element": "Top bar \"\u22ee\" menu button",
+    "problem": "A vertical-dots menu sits beside the share button and the \"\u2022\u2022\u2022\" toolbar overflow, so users cannot tell what each contains.",
+    "fix": "Consolidate the overflow menus or label them with tooltips such as \"Document options\".",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s12-10",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s12",
+    "topic_hits": [
+      "avatar"
+    ],
+    "element": "Saved status text",
+    "problem": "The gray \"Saved\" text sits tight against the avatars with no icon, so it reads as part of the avatar group.",
+    "fix": "Add a check icon and more spacing before the avatars.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s15-3",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s15",
+    "topic_hits": [
+      "blank gap"
+    ],
+    "element": "dashboard-app row",
+    "problem": "The row is about 40px taller than the others, leaving a blank gap below its content and breaking the list rhythm.",
+    "fix": "Remove the extra height and use the same 68px row height as the others.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s15-4",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s15",
+    "topic_hits": [
+      "kebab",
+      "three-dot"
+    ],
+    "element": "Three-dot row menu buttons",
+    "problem": "The icon-only kebab buttons have no label and a small hit area, and it is unclear what actions they offer.",
+    "fix": "Add an aria-label and tooltip such as \"Project actions\", and enlarge the hit area to at least 32px.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s15-7",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s15",
+    "topic_hits": [
+      "avatar"
+    ],
+    "element": "Avatar letter tiles (M, D, D, A, B, S)",
+    "problem": "The identical gray letter tiles carry no distinguishing color, and docs and dashboard-app both show \"D\".",
+    "fix": "Use unique colors per project or real project icons.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s15-9",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s15",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Search projects input",
+    "problem": "The input has a very light border and light placeholder text, and it is 40px tall vs the 36px New project button, so the two are misaligned.",
+    "fix": "Darken the border and placeholder slightly and match the heights of the input and button.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s16-1",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s16",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Password field placeholder dots",
+    "problem": "The password field shows grey dots that look like a pre-filled value, so users may think it's already filled or can't tell it's empty.",
+    "fix": "Leave the field visually empty or use a real placeholder like 'Enter your password', and add a show/hide toggle.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s16-4",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s16",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Email placeholder \"you@company.com\"",
+    "problem": "The placeholder is light grey on white and low in contrast.",
+    "fix": "Darken the placeholder text to at least 4.5:1 contrast.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s16-8",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s16",
+    "topic_hits": [
+      "placeholder"
+    ],
+    "element": "Stackhouse logo mark",
+    "problem": "The logo is a plain dark rounded square with no glyph, so it looks like a placeholder.",
+    "fix": "Replace with the actual brand mark.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s17-3",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s17",
+    "topic_hits": [
+      "placeholder",
+      "colour block"
+    ],
+    "element": "Product image areas (flat pink, yellow, grey, green blocks)",
+    "problem": "The product images are plain colour blocks, so shoppers can't see what the item looks like and the grey one looks like a failed load.",
+    "fix": "Show real product photos, or a consistent placeholder with an item icon while loading.",
+    "a1_review": null
+  },
+  {
+    "finding_id": "b5-s17-10",
+    "prompt": "b",
+    "run": 5,
+    "screen": "s17",
+    "topic_hits": [
+      "gradient"
+    ],
+    "element": "Promo banner subtext 'Code BASIL20 \u00b7 ends Sunday'",
+    "problem": "Thin white text on the light orange part of the gradient has low contrast.",
+    "fix": "Darken the gradient or increase the text weight and size.",
+    "a1_review": null
+  }
+]
